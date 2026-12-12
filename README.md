@@ -1,38 +1,41 @@
-# Hi there! I'm Alexander Martinez Moron 👋
+# Hi, I'm Alexander Martínez Morón 👋
 
-Senior .NET Developer | Mobile Specialist | AI Augmented Dev
+**Senior .NET & mobile developer** from Almería, Spain. I like taking projects from idea to production: the C# backend, the Android and cross-platform apps, and the servers they run on.
 
-I am a software engineer focused on building scalable, high-availability systems and optimizing technical debt through AI-driven methodologies (B-Coding). Currently, I lead technical support and microservices refactoring at **GreenSide Solutions**.
-
----
-
-### 🌐 My Digital Lab
-This is my official personal corner, hosted on my own high-performance infrastructure:
-👉 **[alexandermartinez.dev | Portfolio](https://amartinez.duckdns.org)**
+- 🧭 **Support Lead at Ndovo**: I meet clients, scope their needs and prepare quotes, own the release schedule, and coordinate fixes when something breaks in production.
+- ☀️ **Founder of [Solunda Studio](https://solundastudio.com/)**: my own studio, where I build apps and games and do custom work for mobile, desktop and web.
+- 🌐 **Portfolio:** [amartinez.duckdns.org](https://amartinez.duckdns.org/)
 
 ---
 
-### 🛠 Tech Stack & Expertise
+### 🚀 Things I've built
 
-* **Backend:** .NET Core, C#, Java, TypeScript.
-* **Mobile:** Kotlin, Android Clean Architecture.
-* **AI & Innovation:** AI Agents, B-Coding, Firebase AI Logic.
-* **Infrastructure (Home Lab):** Proxmox VE, LXC, Docker, Nginx Proxy Manager.
-* **Networking:** MikroTik, Segmented LAN/WAN (Macvlan), Hairpin NAT.
-
----
-
-### 🏗 Infrastructure Spotlight
-My personal portfolio is a proof-of-concept for my hybrid lab:
-* **Hosting:** Hosted on a lightweight **LXC container** within **Proxmox**.
-* **Reverse Proxy:** Traffic managed via **Nginx Proxy Manager** on a Ugreen NAS.
-* **Networking:** Hybrid LAN/WAN access with **MikroTik** routing and advanced ACL security.
+| Project | What it is | Stack |
+|---|---|---|
+| ⚽ **[QuintaFalta](https://solundastudio.com/quintafalta/)** | App to run amateur football and basketball matches and leagues: live scoreboard shared between several people, scorers, MVP and standings. **Beta on Google Play.** | React Native · Expo · TypeScript · Supabase · PostgreSQL |
+| 🏄 **[Spots Almería](https://surf.amartinez.duckdns.org/)** | Installable web app that tells you whether today is a surf or windsurf day on four Almería beaches. | PWA · JavaScript · Open-Meteo |
+| 📅 **CitaTe** | Web platform for professionals to manage appointments and services automatically. | Java · TypeScript |
 
 ---
 
-### 📫 Connect with me
-* **LinkedIn:** [alexander-martinez-moron](https://www.linkedin.com/in/alexander-martinez-moron)
-* **Email:** [alex.martinezmoron@gmail.com](mailto:alex.martinezmoron@gmail.com)
+### 🛠 What I work with
+
+- **Backend:** .NET · C# · microservices · SQL Server performance · PostgreSQL · Java
+- **Mobile & web:** Kotlin · Android · React Native · Expo · TypeScript · Supabase · Firebase
+- **Infrastructure:** Docker · Proxmox · Nginx · CI/CD · networking & VoIP
+- **AI:** I build with AI agents to move faster, and I review and test every change.
 
 ---
-*Generated with precision and hosted with pride.*
+
+### 💼 Experience
+
+- **Ndovo** · Support Lead · 2026 – now
+- **Solunda Studio** · Independent developer · 2025 – now
+- **Greenside Solutions** · Senior .NET Developer & Support Lead · 2023 – 2025
+- **INELCOM** · Projects & infrastructure manager · 2017 – 2023
+
+---
+
+### 📫 Let's talk
+
+Got a project in mind? Write to me at **[solundastudio@gmail.com](mailto:solundastudio@gmail.com)** or find me on **[LinkedIn](https://www.linkedin.com/in/alexander-martinez-moron)**.
